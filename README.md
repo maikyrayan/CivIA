@@ -7,7 +7,7 @@
 
 # CivIA — AI Applied to Civil Engineering
 
-> **Independent research and software development initiative exploring the application of artificial intelligence in technical engineering environments.**
+> **Independent research and software development initiative exploring agentic AI systems for technical auditing, contract management, and construction workflows.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maiky_Rayan-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maiky-rayan)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -26,48 +26,51 @@
 
 **CivIA** is an independent research and software development initiative exploring the application of artificial intelligence in Civil Engineering.
 
-The initiative brings together civil engineering expertise and software development practices to investigate new possibilities for applying AI in technical environments.
+Combining civil engineering domain knowledge with modern software engineering, CivIA investigates how agentic AI workflows can assist engineers in consulting project scope, contracts, amendments, and measurement spreadsheets with strict source traceability by document and page.
 
-This repository provides an institutional overview of CivIA and selected demonstrations of its development.
+This repository provides an institutional overview of CivIA and selected demonstrations of its current capabilities.
 
 ---
 
-### 2. Core Competencies
+### 2. Core Capabilities
 
-- **Python & Software Development:** Modular development, typing, and software engineering practices.
-- **Generative AI Applications:** Working with large language models and AI-powered applications.
-- **Web Application Development:** Building dynamic interfaces focused on usability and clear communication.
-- **Engineering Domain Knowledge:** Applying civil engineering expertise to organize and evaluate technical information.
+- **Agentic Cross-Document Analysis:** Multi-step orchestration across contracts, contract amendments, technical specifications (`.pdf`), measurement sheets (`.xlsx`), and external economic indices, with explicit citations.
+- **Hybrid Inference (Cloud & Local GPU):** Seamless switching between frontier cloud providers and **on-device local execution (`CivIA Local`)**, enabling confidential document analysis using local hardware resources.
+- **Deterministic Financial Verification:** Tool-assisted mathematical validation of contractual balances, statutory amendment caps, and cumulative measurements to prevent arithmetic hallucinations.
+- **Python Architecture & Technical UX:** Modular, typed Python backend paired with persistent session history and a high-contrast web interface featuring adaptive light and dark themes.
 
 ---
 
 ### 3. Demonstration
 
-In complex technical environments, critical information can easily be overlooked or scattered across disparate documents, leading to decisions made without full contextual visibility.
+In construction and contract administration, critical figures and clauses are often fragmented across contracts, addenda, and spreadsheets—creating financial and compliance risks when evaluated in isolation.
 
-Explore a demonstration of how CivIA approaches this challenge:
+Explore how CivIA addresses this challenge:
 
 🎥 **[Watch the demonstration on LinkedIn](https://lnkd.in/p/dzugkSXK)**
 
-#### Interface Overview
+#### Interface & Hybrid Execution Overview
 
-![CivIA — Initial Interface](assets/01-interface-inicial.png)
-*Initial application interface with suggested technical domains.*
+![CivIA — Initial Interface](assets/civia-interface-inicial.png)
+*Initial workspace connected to the project document base, featuring session history and unified cloud/local provider selection.*
 
-![CivIA — Document Query](assets/02-consulta-documental.png)
-*Contextual query on contractual values and cumulative execution balance.*
+| Local Execution — Light Theme | Local Execution — Dark Theme |
+| :---: | :---: |
+| ![CivIA Local — Light Theme](assets/civia-modo-local-claro.png) | ![CivIA Local — Dark Theme](assets/civia-modo-local-escuro.png) |
 
-![CivIA — Analytical Continuity](assets/03-continuidade-analitica.png)
-*Conversational continuity and calculated execution percentage.*
+*`CivIA Local` mode running directly on device hardware, with contextual status feedback and adaptive light/dark visual themes.*
+
+![CivIA — Cross-Document Audit in Local Mode](assets/civia-auditoria-modo-local.png)
+*On-device contractual balance audit cross-referencing the base contract, two amendments (`.pdf`), and two measurement bulletins (`.xlsx`) to detect a R$ 246,000 discrepancy with explicit source citations.*
 
 ---
 
 ### 4. Technologies & Areas
 
 - **Programming:** Python
-- **Artificial Intelligence:** Generative AI and Large Language Models (LLMs)
-- **Software Development:** Web Applications
-- **Application Domain:** Civil Engineering
+- **Artificial Intelligence:** Agentic Workflows, Retrieval-Augmented Generation (RAG), Cloud & Local LLM Inference
+- **Software Development:** Web Applications, Persistent Session Memory & Computational Tool Calling
+- **Application Domain:** Civil Engineering, Construction Contracts & Cost Control
 
 ---
 
@@ -94,50 +97,53 @@ Developed by **Maiky Rayan**, Civil Engineer focused on the intersection of engi
 
 ### 1. Sobre a Iniciativa
 
-O **CivIA** é uma iniciativa independente de pesquisa e desenvolvimento de software que explora aplicações de inteligência artificial na Engenharia Civil.
+O **CivIA** é uma iniciativa independente de pesquisa e desenvolvimento de software voltada à aplicação de inteligência artificial na Engenharia Civil.
 
-A iniciativa integra conhecimentos de engenharia civil e práticas de desenvolvimento de software para investigar novas possibilidades de aplicação da IA em ambientes técnicos.
+Integrando domínio técnico de engenharia civil e práticas modernas de engenharia de software, o CivIA investiga o uso de fluxos agênticos para apoiar a consulta de escopo, contratos, termos aditivos e boletins de medição de obras, com referência direta ao documento e à página.
 
-Este repositório apresenta uma visão institucional do CivIA e demonstrações selecionadas de seu desenvolvimento.
+Este repositório apresenta uma visão institucional do CivIA e demonstrações selecionadas de sua evolução atual.
 
 ---
 
-### 2. Competências Principais
+### 2. Competências e Capacidades Principais
 
-- **Python e Desenvolvimento de Software:** Desenvolvimento modular, tipagem e boas práticas de engenharia de software.
-- **Aplicações de IA Generativa:** Trabalho com modelos de linguagem e aplicações baseadas em inteligência artificial.
-- **Desenvolvimento de Aplicações Web:** Construção de interfaces dinâmicas com foco em usabilidade e clareza de comunicação.
-- **Conhecimento de Domínio em Engenharia:** Aplicação de conhecimentos de engenharia civil na organização e análise de informações técnicas.
+- **Orquestração Agêntica e Cruzamento Documental:** Decomposição de consultas técnicas cruzando contratos, termos aditivos, memoriais descritivos (`.pdf`), planilhas de medição (`.xlsx`) e índices econômicos oficiais, com citação explícita das fontes.
+- **Inferência Híbrida (Nuvem e GPU Local):** Alternância direta entre provedores em nuvem e **execução local no próprio dispositivo (`CivIA Local`)**, viabilizando análises sobre acervos sensíveis com processamento local.
+- **Verificação Matemática Determinística:** Conferência algorítmica assistida por ferramentas para apuração de saldos contratuais, limites legais de aditivos e acumulados medidos, mitigando erros aritméticos.
+- **Arquitetura em Python e UX Técnica:** Backend modular e tipado com persistência de sessões, integrado a uma interface web responsiva de alto contraste nos temas claro e escuro.
 
 ---
 
 ### 3. Demonstração
 
-Em ambientes técnicos complexos, informações relevantes podem passar despercebidas ou estar dispersas, o que pode levar a decisões sem uma visão completa do contexto.
+Na gestão de obras e contratos, valores, prazos e alterações de escopo ficam distribuídos entre múltiplos documentos e planilhas — cenário em que leituras isoladas podem gerar aprovações indevidas ou divergências financeiras.
 
-Conheça uma demonstração de como o CivIA explora esse desafio:
+Conheça uma demonstração prática de como o CivIA atua nesse contexto:
 
 🎥 **[Assistir à demonstração no LinkedIn](https://lnkd.in/p/dzugkSXK)**
 
-#### Visão da Interface
+#### Visão da Interface e Execução Híbrida
 
-![CivIA — Interface Inicial](assets/01-interface-inicial.png)
-*Tela inicial da aplicação com tópicos técnicos sugeridos.*
+![CivIA — Interface Inicial](assets/civia-interface-inicial.png)
+*Tela inicial conectada ao acervo documental da obra, com histórico de sessões e seletor unificado entre provedores em nuvem e execução local.*
 
-![CivIA — Consulta Documental](assets/02-consulta-documental.png)
-*Consulta de valores contratuais e saldo acumulado de medições.*
+| Modo Local — Tema Claro | Modo Local — Tema Escuro |
+| :---: | :---: |
+| ![CivIA Local — Tema Claro](assets/civia-modo-local-claro.png) | ![CivIA Local — Tema Escuro](assets/civia-modo-local-escuro.png) |
 
-![CivIA — Continuidade Analítica](assets/03-continuidade-analitica.png)
-*Continuidade de raciocínio e cálculo do percentual executado.*
+*Modo `CivIA Local` em execução direta nos recursos do dispositivo, com indicação contextual de operação local e temas claro/escuro.*
+
+![CivIA — Auditoria Documental em Modo Local](assets/civia-auditoria-modo-local.png)
+*Auditoria de saldo contratual executada localmente, cruzando contrato base, dois termos aditivos (`.pdf`) e dois boletins de medição (`.xlsx`) para identificar uma divergência de R$ 246 mil com referência direta às fontes.*
 
 ---
 
 ### 4. Tecnologias e Áreas
 
 - **Programação:** Python
-- **Inteligência Artificial:** IA Generativa e Modelos de Linguagem (LLMs)
-- **Desenvolvimento de Software:** Aplicações Web
-- **Domínio de Aplicação:** Engenharia Civil
+- **Inteligência Artificial:** Fluxos Agênticos, RAG (Retrieval-Augmented Generation) e Inferência Híbrida de LLMs (Nuvem e Local)
+- **Desenvolvimento de Software:** Aplicações Web, Memória Persistente de Sessões e Integração de Ferramentas Computacionais
+- **Domínio de Aplicação:** Engenharia Civil, Gestão Contratual de Obras e Controle de Medições
 
 ---
 
