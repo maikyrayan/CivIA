@@ -47,7 +47,7 @@ In construction and contract administration, critical figures and clauses are of
 
 Explore how CivIA addresses this challenge:
 
-🎥 **[Watch the demonstration on LinkedIn](https://lnkd.in/p/dzugkSXK)**
+🎥 **[Watch the demonstration on LinkedIn](https://lnkd.in/p/dcjHDN_s)**
 
 #### Interface & Hybrid Execution Overview
 
@@ -120,7 +120,7 @@ Na gestão de obras e contratos, valores, prazos e alterações de escopo ficam 
 
 Conheça uma demonstração prática de como o CivIA atua nesse contexto:
 
-🎥 **[Assistir à demonstração no LinkedIn](https://lnkd.in/p/dzugkSXK)**
+🎥 **[Assistir à demonstração no LinkedIn](https://lnkd.in/p/dcjHDN_s)**
 
 #### Visão da Interface e Execução Híbrida
 
