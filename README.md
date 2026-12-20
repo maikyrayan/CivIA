@@ -7,7 +7,7 @@
 
 # CivIA — AI Applied to Civil Engineering
 
-> **Independent research and software development initiative exploring agentic AI systems for technical auditing, contract management, and construction workflows.**
+> **Independent research and software development initiative exploring multi-agent AI systems for technical auditing, contract governance, and construction workflows.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maiky_Rayan-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maiky-rayan)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -26,7 +26,7 @@
 
 **CivIA** is an independent research and software development initiative exploring the application of artificial intelligence in Civil Engineering.
 
-Combining civil engineering domain knowledge with modern software engineering, CivIA investigates how agentic AI workflows can assist engineers in consulting project scope, contracts, amendments, and measurement spreadsheets with strict source traceability by document and page.
+Combining civil engineering domain knowledge with modern software engineering, CivIA investigates how multi-agent AI workflows can assist engineers in auditing contracts, amendments, project scope, and measurement spreadsheets—with strict source traceability by document and page and mandatory human oversight on high-risk decisions.
 
 This repository provides an institutional overview of CivIA and selected demonstrations of its current capabilities.
 
@@ -34,25 +34,39 @@ This repository provides an institutional overview of CivIA and selected demonst
 
 ### 2. Core Capabilities
 
-- **Agentic Cross-Document Analysis:** Multi-step orchestration across contracts, contract amendments, technical specifications (`.pdf`), measurement sheets (`.xlsx`), and external economic indices, with explicit citations.
+- **Multi-Agent Orchestration & Specialized Auditors:** Task decomposition across contracts, amendments, technical specifications (`.pdf`), measurement sheets (`.xlsx`), and authoritative public legal references—delegating complex analyses on demand to specialized legal and measurement auditors.
+- **Human-in-the-Loop (HITL) Governance:** Automated risk triage pauses execution on high-impact scenarios (contract amendments, scope reintroductions, and measurement disallowances), allowing the responsible engineer to approve, edit, or redirect the analysis before issuance.
 - **Hybrid Inference (Cloud & Local GPU):** Seamless switching between frontier cloud providers and **on-device local execution (`CivIA Local`)**, enabling confidential document analysis using local hardware resources.
-- **Deterministic Financial Verification:** Tool-assisted mathematical validation of contractual balances, statutory amendment caps, and cumulative measurements to prevent arithmetic hallucinations.
-- **Python Architecture & Technical UX:** Modular, typed Python backend paired with persistent session history and a high-contrast web interface featuring adaptive light and dark themes.
+- **Deterministic Financial Verification & Memory:** Tool-assisted mathematical validation of contractual balances, statutory amendment caps, and cumulative measurements to mitigate arithmetic hallucinations, paired with persistent session history.
 
 ---
 
 ### 3. Demonstration
 
-In construction and contract administration, critical figures and clauses are often fragmented across contracts, addenda, and spreadsheets—creating financial and compliance risks when evaluated in isolation.
-
-Explore how CivIA addresses this challenge:
+In construction and contract administration, critical figures, clauses, and scope changes are fragmented across contracts, addenda, and spreadsheets—creating financial and compliance risks when evaluated in isolation.
 
 🎥 **[Watch the demonstration on LinkedIn](https://lnkd.in/p/dcjHDN_s)**
 
-#### Interface & Hybrid Execution Overview
+#### Multi-Agent Audit & Human-in-the-Loop Workflow
 
-![CivIA — Initial Interface](assets/civia-interface-inicial.png)
-*Initial workspace connected to the project document base, featuring session history and unified cloud/local provider selection.*
+*Scenario: A contractor submits a R$ 450,000 amendment request to build a new covered sports court (after court roofing had already been suppressed in a prior addendum) alongside Measurement Proposal 03 (R$ 260,000).*
+
+![CivIA — Multi-Agent Subagents Running Live](assets/01-subagentes-em-execucao.png)
+*1. Real-time orchestration: two specialized auditors executing in parallel while inspecting project clauses and measurement spreadsheets.*
+
+![CivIA — Full Traceability Across 8 Steps and Technical Opinion](assets/02-rastreabilidade-etapas-parecer.png)
+*2. Traceability & evidence: 8 cross-document and public web verification steps, deterministic comparison, active specialized auditors (`Auditor Jurídico` and `Auditor de Medições`), and grounded legal-technical opinion.*
+
+| High-Risk Alert (HITL) | Engineer Intervention |
+| :---: | :---: |
+| ![CivIA — High-Risk Human Review Gate](assets/03-governanca-alerta-risco-hitl.png) | ![CivIA — Engineer Rejecting with Technical Direction](assets/04-intervencao-humana-feedback.png) |
+
+*3–4. Human governance in action: automatic high-risk alert flagging the reintroduced scope (+581.82% vs. suppressed reference) and R$ 121,000 in disallowances—followed by the engineer instructing the agent to strip irregular items and draft a concise notice to the contractor.*
+
+![CivIA — Final Disallowance Table and Contractor Notice](assets/05-auditoria-glosas-minuta-final.png)
+*5. Final executive deliverable: audited disallowance table (items `02.01`, `04.02`, and `09.01` totaling R$ 121,000.00; R$ 139,000.00 eligible for approval) and a formal notice ready to send to the contractor.*
+
+#### On-Device Execution & Adaptive Interface (`CivIA Local`)
 
 | Local Execution — Light Theme | Local Execution — Dark Theme |
 | :---: | :---: |
@@ -60,17 +74,14 @@ Explore how CivIA addresses this challenge:
 
 *`CivIA Local` mode running directly on device hardware, with contextual status feedback and adaptive light/dark visual themes.*
 
-![CivIA — Cross-Document Audit in Local Mode](assets/civia-auditoria-modo-local.png)
-*On-device contractual balance audit cross-referencing the base contract, two amendments (`.pdf`), and two measurement bulletins (`.xlsx`) to detect a R$ 246,000 discrepancy with explicit source citations.*
-
 ---
 
 ### 4. Technologies & Areas
 
 - **Programming:** Python
-- **Artificial Intelligence:** Agentic Workflows, Retrieval-Augmented Generation (RAG), Cloud & Local LLM Inference
-- **Software Development:** Web Applications, Persistent Session Memory & Computational Tool Calling
-- **Application Domain:** Civil Engineering, Construction Contracts & Cost Control
+- **Artificial Intelligence:** Multi-Agent Workflows, Retrieval-Augmented Generation (RAG), Human-in-the-Loop Governance (HITL), Hybrid Cloud & Local LLM Inference
+- **Software Development:** Web Applications, Real-Time Streaming, Persistent Session Memory & Computational Tool Calling
+- **Application Domain:** Civil Engineering, Public & Private Construction Contracts, and Measurement Auditing
 
 ---
 
@@ -85,7 +96,7 @@ This repository serves exclusively as an institutional showcase and professional
 
 ### 6. Professional Profile
 
-Developed by **Maiky Rayan**, Civil Engineer focused on the intersection of engineering expertise, software development, and artificial intelligence.
+Developed by **Maiky Rayan**, Civil Engineer focused on the intersection of engineering expertise, software development, and applied artificial intelligence.
 
 💼 **[Connect on LinkedIn](https://www.linkedin.com/in/maiky-rayan)**  
 📍 Brazil
@@ -99,7 +110,7 @@ Developed by **Maiky Rayan**, Civil Engineer focused on the intersection of engi
 
 O **CivIA** é uma iniciativa independente de pesquisa e desenvolvimento de software voltada à aplicação de inteligência artificial na Engenharia Civil.
 
-Integrando domínio técnico de engenharia civil e práticas modernas de engenharia de software, o CivIA investiga o uso de fluxos agênticos para apoiar a consulta de escopo, contratos, termos aditivos e boletins de medição de obras, com referência direta ao documento e à página.
+Integrando domínio técnico de engenharia civil e práticas modernas de engenharia de software, o CivIA investiga o uso de sistemas multiagentes para apoiar a auditoria de contratos, termos aditivos, escopo de projeto e boletins de medição de obras — com rastreabilidade rigorosa por documento e página e supervisão humana em decisões críticas.
 
 Este repositório apresenta uma visão institucional do CivIA e demonstrações selecionadas de sua evolução atual.
 
@@ -107,25 +118,39 @@ Este repositório apresenta uma visão institucional do CivIA e demonstrações 
 
 ### 2. Competências e Capacidades Principais
 
-- **Orquestração Agêntica e Cruzamento Documental:** Decomposição de consultas técnicas cruzando contratos, termos aditivos, memoriais descritivos (`.pdf`), planilhas de medição (`.xlsx`) e índices econômicos oficiais, com citação explícita das fontes.
-- **Inferência Híbrida (Nuvem e GPU Local):** Alternância direta entre provedores em nuvem e **execução local no próprio dispositivo (`CivIA Local`)**, viabilizando análises sobre acervos sensíveis com processamento local.
-- **Verificação Matemática Determinística:** Conferência algorítmica assistida por ferramentas para apuração de saldos contratuais, limites legais de aditivos e acumulados medidos, mitigando erros aritméticos.
-- **Arquitetura em Python e UX Técnica:** Backend modular e tipado com persistência de sessões, integrado a uma interface web responsiva de alto contraste nos temas claro e escuro.
+- **Orquestração Multiagente e Auditores Especializados:** Decomposição de consultas entre contratos, termos aditivos, memoriais descritivos (`.pdf`), planilhas de medição (`.xlsx`) e fontes públicas oficiais — acionando sob demanda auditores especializados em análise jurídica e conferência de medições.
+- **Governança Human-in-the-Loop (HITL):** Triagem automática de risco que pausa o fluxo em cenários sensíveis (aditivos, reintrodução de escopo suprimido e glosas de medição), permitindo ao engenheiro responsável aprovar, editar ou redirecionar o parecer antes da emissão.
+- **Inferência Híbrida (Nuvem e GPU Local):** Alternância direta entre provedores em nuvem e **execução local no próprio dispositivo (`CivIA Local`)**, viabilizando análises sobre acervos confidenciais com processamento local.
+- **Verificação Matemática Determinística e Memória:** Conferência algorítmica assistida por ferramentas para apuração de saldos contratuais, limites legais de aditivos e acumulados medidos, mitigando erros aritméticos, integrada ao histórico persistente de sessões.
 
 ---
 
 ### 3. Demonstração
 
-Na gestão de obras e contratos, valores, prazos e alterações de escopo ficam distribuídos entre múltiplos documentos e planilhas — cenário em que leituras isoladas podem gerar aprovações indevidas ou divergências financeiras.
-
-Conheça uma demonstração prática de como o CivIA atua nesse contexto:
+Na gestão de obras e contratos, valores, cláusulas e alterações de escopo ficam distribuídos entre múltiplos documentos e planilhas — cenário em que leituras isoladas geram riscos financeiros e de conformidade.
 
 🎥 **[Assistir à demonstração no LinkedIn](https://lnkd.in/p/dcjHDN_s)**
 
-#### Visão da Interface e Execução Híbrida
+#### Fluxo Multiagente e Revisão Humana (HITL)
 
-![CivIA — Interface Inicial](assets/civia-interface-inicial.png)
-*Tela inicial conectada ao acervo documental da obra, com histórico de sessões e seletor unificado entre provedores em nuvem e execução local.*
+*Cenário: A construtora protocola pedido de aditivo de R$ 450 mil para construir uma nova quadra coberta (após a cobertura original ter sido suprimida em aditivo anterior) junto à Proposta de Medição 03 (R$ 260 mil).*
+
+![CivIA — Subagentes Especializados em Execução](assets/01-subagentes-em-execucao.png)
+*1. Orquestração em tempo real: dois auditores especializados executando em paralelo durante a inspeção das cláusulas e planilhas da obra.*
+
+![CivIA — Rastreabilidade de 8 Etapas e Parecer Técnico](assets/02-rastreabilidade-etapas-parecer.png)
+*2. Rastreabilidade e evidências: 8 etapas de busca documental e web, cálculo determinístico, acionamento dos auditores especializados (`Auditor Jurídico` e `Auditor de Medições`) e parecer fundamentado.*
+
+| Alerta de Risco Alto (HITL) | Intervenção do Engenheiro |
+| :---: | :---: |
+| ![CivIA — Trava de Revisão Humana em Risco Alto](assets/03-governanca-alerta-risco-hitl.png) | ![CivIA — Engenheiro Rejeitando com Orientação Técnica](assets/04-intervencao-humana-feedback.png) |
+
+*3–4. Governança humana na prática: alerta automático destacando reintrodução de escopo suprimido (+581,82% sobre a referência original) e glosas de R$ 121 mil — seguido pela orientação direta do engenheiro para expurgar os itens irregulares e redigir resposta formal à construtora.*
+
+![CivIA — Tabela Final de Glosas e Minuta à Construtora](assets/05-auditoria-glosas-minuta-final.png)
+*5. Entrega executiva final: tabela auditada de glosas (itens `02.01`, `04.02` e `09.01`, totalizando R$ 121.000,00; R$ 139.000,00 elegíveis para atesto) e minuta sucinta pronta para envio à contratada.*
+
+#### Execução Local e Interface Adaptativa (`CivIA Local`)
 
 | Modo Local — Tema Claro | Modo Local — Tema Escuro |
 | :---: | :---: |
@@ -133,17 +158,14 @@ Conheça uma demonstração prática de como o CivIA atua nesse contexto:
 
 *Modo `CivIA Local` em execução direta nos recursos do dispositivo, com indicação contextual de operação local e temas claro/escuro.*
 
-![CivIA — Auditoria Documental em Modo Local](assets/civia-auditoria-modo-local.png)
-*Auditoria de saldo contratual executada localmente, cruzando contrato base, dois termos aditivos (`.pdf`) e dois boletins de medição (`.xlsx`) para identificar uma divergência de R$ 246 mil com referência direta às fontes.*
-
 ---
 
 ### 4. Tecnologias e Áreas
 
 - **Programação:** Python
-- **Inteligência Artificial:** Fluxos Agênticos, RAG (Retrieval-Augmented Generation) e Inferência Híbrida de LLMs (Nuvem e Local)
-- **Desenvolvimento de Software:** Aplicações Web, Memória Persistente de Sessões e Integração de Ferramentas Computacionais
-- **Domínio de Aplicação:** Engenharia Civil, Gestão Contratual de Obras e Controle de Medições
+- **Inteligência Artificial:** Fluxos Multiagentes, RAG (Retrieval-Augmented Generation), Governança Human-in-the-Loop (HITL) e Inferência Híbrida de LLMs (Nuvem e Local)
+- **Desenvolvimento de Software:** Aplicações Web, Streaming em Tempo Real, Memória Persistente de Sessões e Integração de Ferramentas Computacionais
+- **Domínio de Aplicação:** Engenharia Civil, Gestão Contratual de Obras e Auditoria de Medições
 
 ---
 
